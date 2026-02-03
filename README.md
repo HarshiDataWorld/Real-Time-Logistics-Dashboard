@@ -27,7 +27,7 @@ This dashboard helps stakeholders quickly identify performance trends, operation
 * **Previous Month (PM) Comparison** – Performance comparison with the previous month
 
 ---
-
+## 📷 Dashboard Preview 
 ## 🛠️ Tools & Technologies
 
 * **Power BI** – Dashboard creation and data visualization
